@@ -132,41 +132,6 @@ Save Best Model
 
 ✔ Saved the trained model using Joblib
 
----
-
-# 📷 Project Outputs
-
-
-
-## ROC Curve
-
-> Add image here
-
-```
-images/Screenshot 2026-07-010 145143.png
-```
-
----
-
-## SHAP Summary Plot
-
-> Add image here
-
-```
-images/Screenshot 2026-07-010 145742.png
-```
-
----
-
-## Feature Importance
-
-> Add image here
-
-```
-images/Screenshot 2026-07-010 151043.png
-```
-
----
 
 # 📁 Project Structure
 
